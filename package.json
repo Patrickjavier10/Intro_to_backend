@@ -1,0 +1,19 @@
+{
+  "name": "intro_to_backend",
+  "version": "1.0.0",
+  "description": "a tutorial for intro to backend",
+  "license": "ISC",
+  "author": "Patrick Javier",
+  "main": "backend/src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.1"
+  }
+}
